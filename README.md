@@ -6,6 +6,10 @@
   * ID: `catatsuy`
   * URL: https://www.catatsuy.org/
 
+## 職務要約
+
+ピクシブ、メルカリ、PR TIMESにおいて、大規模Webサービスの開発・インフラ設計・運用に従事。Webパフォーマンス、ネットワークプロトコル、CDN、Goによるソフトウェア開発を得意とする。2021年4月からPR TIMESのCTOとして、既存サービスの技術基盤の刷新、技術的な意思決定、開発組織のマネジメントに取り組んでいる。業務外でもOSSの開発・メンテナンス、技術書の執筆、ISUCONの出題・運営、技術解説Podcastの配信などを継続している。
+
 ## 職務経歴
 
 ### 株式会社PR TIMES
@@ -18,30 +22,38 @@
 
 #### 主な取り組み・実績
 
-  * レガシーシステムの刷新
-    * オンプレミスからAWSへの移行とデータセンター撤退を推進
-    * PHPのバージョンアップと旧社内管理画面の全廃を推進
-    * JWTによるサービス間の認証状態の共有と、フロントエンドのReact・Next.jsへの段階的なリプレイスを推進
-    * セキュリティ診断で判明した課題への対応やログイン機能の強化を進め、継続的に改善できる技術基盤を整備
-  * 開発組織の改革
-    * 開発組織のマネジメントと技術方針の策定
-    * リファクタリングデーの導入・継続を通じて、技術的負債を継続的に解消する文化を醸成
-    * 開発者ブログなどを通じた技術発信を推進
+CTOとして開発組織のマネジメント、技術方針の策定、技術的な意思決定および各プロジェクトの技術支援を担当。サービスを継続運用しながら変更可能なシステムにする方針で、開発組織とともに段階的な刷新を進めた。
+
+  * レガシーシステム・インフラの刷新
+    * 2022年にPR TIMESのオンプレミス環境からAWSへの移行、2023年にデータセンター撤退を完了
+    * PHPや各種ミドルウェアのバージョンアップ、検索基盤のOpenSearchへの移行
+    * 既存のPHPアプリケーションを活用しながら、フロントエンドをReactベースのコードへ段階的に移行する技術方針を策定
+    * Next.jsによるSSRの導入、CDNのCloudFrontからFastlyへの移行、CDNでのキャッシュを前提にしたアクセスログ基盤の刷新を通じて、新しい配信基盤を整備
+  * 認証認可・セキュリティ基盤の改善
+    * 既存の認証システムの課題を整理し、JWTを利用した認証認可基盤を設計。通常のリクエストを認証サーバーなどに集中させず、各アプリケーションが認証状態を共有しながら個別に認可する構成を採用
+    * 外部のセキュリティ診断で判明した課題への対応、二段階認証などのログイン機能の強化、削除済みデータの保持仕様の見直しを推進
+    * ファイル改竄検知ツールkekkaiをGoで開発し、実運用に導入
   * 事業基盤の改善
-    * サービスの継続運用と変更に耐えられる基盤づくりを両立する方針で、大規模なシステム刷新を段階的に推進
+    * 旧社内管理画面の段階的な刷新を進め、2025年に全廃を完了。FAX配信の自動化などの業務改善にもつなげた
+    * 企業向け管理画面やプレスリリース掲載ページなどのコード刷新・UIリニューアルを推進
+  * 開発組織・開発生産性の改善
+    * 月1回のリファクタリングデーを導入・継続し、リファクタリングやライブラリ更新を日常的に行う文化を醸成
+    * デプロイ頻度などを計測し、開発生産性の可視化と改善を推進
+    * GitHub Pull Requestに対する生成AIを活用した自動レビューの導入
+    * 新卒研修・社内ISUCONの開催などのエンジニア教育と、開発者ブログなどを通じた技術発信を推進
 
 #### 公開エントリ
 
 * PR TIMESの認証認可を再設計するときに考えたこと | PR TIMES 開発者ブログ https://developers.prtimes.com/2026/08/24/authentication-authorization-redesign/
 * PR TIMESがPHPを使い続ける判断軸 | PR TIMES 開発者ブログ https://developers.prtimes.com/2026/01/07/prtimes-php-technology-choice/
-* 変わらないサービスから、変えていけるサービスへ ──「そのままにしない」を続けてきた4年半 | PR TIMES 開発者ブログ https://developers.prtimes.jp/2025/12/24/cto_activities_2025/
-* 2024年のPR TIMES開発者ブログ振り返り | PR TIMES 開発者ブログ https://developers.prtimes.jp/2024/12/27/cto_activities_2024/
-* PR TIMES開発本部2023年振り返り | PR TIMES 開発者ブログ https://developers.prtimes.jp/2023/12/28/cto_activities_2023/
-* PR TIMES開発本部2022年振り返り | PR TIMES 開発者ブログ https://developers.prtimes.jp/2022/12/28/cto_activities_2022/
-* 挑戦する組織にするためにCTOになってからやったこと | PR TIMES 開発者ブログ https://developers.prtimes.jp/2021/12/28/cto_activities_2021/
+* 変わらないサービスから、変えていけるサービスへ ──「そのままにしない」を続けてきた4年半 | PR TIMES 開発者ブログ https://developers.prtimes.com/2025/12/24/cto_activities_2025/
+* 2024年のPR TIMES開発者ブログ振り返り | PR TIMES 開発者ブログ https://developers.prtimes.com/2024/12/27/cto_activities_2024/
+* PR TIMES開発本部2023年振り返り | PR TIMES 開発者ブログ https://developers.prtimes.com/2023/12/28/cto_activities_2023/
+* PR TIMES開発本部2022年振り返り | PR TIMES 開発者ブログ https://developers.prtimes.com/2022/12/28/cto_activities_2022/
+* 挑戦する組織にするためにCTOになってからやったこと | PR TIMES 開発者ブログ https://developers.prtimes.com/2021/12/28/cto_activities_2021/
 * ソフトウェアエンジニアが執行役員CTOになった理由 - catatsuy - Medium https://catatsuy.medium.com/ソフトウェアエンジニアが執行役員ctoになった理由-3474c638fa18
-* 「一人じゃない」と思えるチームビルディングが鍵　PHPバージョンアップのために欠かせない“精神論” | PR TIMES 開発者ブログ https://developers.prtimes.jp/2021/08/20/php-versionup-kickoff/
-* PR TIMESの開発本部が目指すこと−PR TIMES 開発者ブログ開設に寄せて− | PR TIMES 開発者ブログ https://developers.prtimes.jp/2021/04/23/goals_dev_div/
+* 「一人じゃない」と思えるチームビルディングが鍵　PHPバージョンアップのために欠かせない“精神論” | PR TIMES 開発者ブログ https://developers.prtimes.com/2021/08/20/php-versionup-kickoff/
+* PR TIMESの開発本部が目指すこと−PR TIMES 開発者ブログ開設に寄せて− | PR TIMES 開発者ブログ https://developers.prtimes.com/2021/04/23/goals_dev_div/
 
 ### 株式会社グルコース（2023/03〜）
 
@@ -51,8 +63,17 @@
 
   * メルカリSREチーム → Developer Productivity Engineering Networkチーム
   * Software Engineer, Infrastructure
-  * Goを中心に開発、CDNの管理やログデータ基盤などを担当
+  * Goを中心に開発、CDNの管理・運用やログデータ基盤などを担当
+  * Google Cloud FunctionsとSlackを利用したCDNキャッシュ削除の仕組みなど、CDN運用の効率化に関わる
+  * プッシュ通知配信基盤gaurunへのOSS貢献（APNsのトークン認証対応、HTTP/2通信のGo標準ライブラリへの移行）
   * メルカリ越境ECのリリースなどを担当
+
+#### 公開エントリ
+
+* Webサービス上の画像変換とWebPの利用について | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/20201211-image-optim-webp/
+* gaurunとGoのHTTP/2事情について | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/2019-12-13-110000/
+* Google Cloud Functionsを使ってSlackで簡単にCDN上のキャッシュを消せるようにする話 | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/2019-09-20-110000/
+* Goでproxy serverを作るときにハマるポイント | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/2018-12-05-105737/
 
 ### ピクシブ株式会社（2013/10〜2018/06）
 
@@ -63,7 +84,7 @@
   * インフラ部でオンプレミスでのインフラ運用、PHPのアプリケーションサーバーやMySQLサーバーの構築・運用を担当
     * 新しい広告サーバーのリリースにインフラ担当として関わり、一部の配信サーバーの実装も担当
 
-## ソフトウェア開発
+## ピクシブでの主なソフトウェア開発
 
 ### 社内広告サーバーのリリース・運用・開発
 
@@ -90,7 +111,7 @@
     * 私とHTTPS化とnginx-luaとPerl - Qiita https://qiita.com/catatsuy/items/33d2615ea03c484dbdad
   * Kyoto Tycoon廃止完了後にすべてのサーバーの移転計画を立てて実施
 
-#### pixivのHTTP/2化
+### pixivのHTTP/2化
 
   * pixivでは障壁があったHTTP/2を有効にする
     * pixivのHTTP/2有効化の軌跡 - pixiv inside https://inside.pixiv.blog/catatsuy/4091
@@ -101,6 +122,9 @@
 
 * 改訂新版 達人が教えるWebパフォーマンスチューニング 〜ISUCONから学ぶ高速化の実践｜技術評論社 https://gihyo.jp/book/2026/978-4-297-16013-5
   * 共著 (2026)
+  * 執筆章：5章 リバースプロキシの利用・6章 キャッシュの活用・7章 押さえておきたい高速化手法
+  * TLS・HTTP/2・HTTP/3・nginxの実運用に関する内容を更新し、103 Early Hintsの解説を追加
+  * ISUCON本を4年ぶりに改訂します｜catatsuy https://note.com/catatsuy/n/n48f0bfffa7b2
 * Software Design 2023年10月号｜技術評論社 https://gihyo.jp/magazine/SD/archive/2023/202310
   * 執筆章：第2特集 速習HTTP/3 次世代プロトコルに対応するための知識を身につけよう 第3章：実践HTTP/3 HTTP/3の現状と対応方法を知ろう
 * 達人が教えるWebパフォーマンスチューニング 〜ISUCONから学ぶ高速化の実践：書籍案内｜技術評論社 https://gihyo.jp/book/2022/978-4-297-12846-3
@@ -121,27 +145,35 @@
 ### Podcast
 
 * 八百万のOSS https://yaoyorozu-oss.henteko07.com/
-  * 2026年から共同ホストとして運営するOSS技術解説Podcast
+  * 2026年5月から共同ホストとして運営するOSS技術解説Podcast
+  * OSSの設計・実装・運用を深掘りし、OSSの作者・メンテナーもゲストとして招いている
+  * 2026年は34回配信
 
 ### ISUCON
 
 ISUCON公式Blog https://isucon.net/
 
-  * ISUCON14 予選敗退
+#### 出題・運営・アドバイザー
+
   * ISUCON13 アドバイザー
+  * ISUCON9 運営・予選出題
+  * ISUCON6 運営・本選出題
+
+#### 競技参加
+
+  * ISUCON2026 個人で参加（AIを活用）
+  * ISUCON14 予選敗退
   * ISUCON12 予選敗退
   * ISUCON11 予選敗退
   * ISUCON10 予選敗退・並行チームとして本選参加
-  * ISUCON9 運営・予選出題
   * ISUCON8 3位
   * ISUCON7 予選敗退
-  * ISUCON6 運営・本選出題
   * ISUCON5 本選出場
   * ISUCON4 準優勝
 
-#### 社内ISUCON (2016-2022)
+#### private-isu (2016〜)
 
-ISUCON運営準備として社内ISUCONを作成。社内ISUCONとして採用実績多数。書籍の題材としても採用されている。
+ISUCON運営準備として社内ISUCONを作成し、private-isuとして公開。企業の社内ISUCONやエンジニア研修での採用実績が多数あり、書籍の題材にも採用されている。2026年現在もOS・ミドルウェア・各言語の実行環境などの更新を継続している。
 
 https://github.com/catatsuy/private-isu
 
@@ -161,14 +193,20 @@ https://github.com/catatsuy/private-isu
 
 その後、2021年にもう一度社内ISUCONとして復活させた。
 
-* 社内ISUCON “TIMES-ISUCON” を開催しました！ | PR TIMES 開発者ブログ https://developers.prtimes.jp/2021/06/04/times-isucon-1/
-* TIMES-ISUCON開催のために5年前のリポジトリに入れた変更を紹介！ | PR TIMES 開発者ブログ https://developers.prtimes.jp/2021/06/07/times-isucon-1-appendix/
+* 社内ISUCON “TIMES-ISUCON” を開催しました！ | PR TIMES 開発者ブログ https://developers.prtimes.com/2021/06/04/times-isucon-1/
+* TIMES-ISUCON開催のために5年前のリポジトリに入れた変更を紹介！ | PR TIMES 開発者ブログ https://developers.prtimes.com/2021/06/07/times-isucon-1-appendix/
 
-2022年に書籍の題材としても利用。
+2022年の初版および2026年の改訂新版で書籍の題材として利用。
 
   * 達人が教えるWebパフォーマンスチューニング 〜ISUCONから学ぶ高速化の実践：書籍案内｜技術評論社 https://gihyo.jp/book/2022/978-4-297-12846-3
   * tatsujin-web-performance/tatsujin-web-performance: 達人が教えるWebパフォーマンスチューニング〜ISUCONから学ぶ高速化の実践 https://github.com/tatsujin-web-performance/tatsujin-web-performance
   * 「達人が教えるWebパフォーマンスチューニング」という本を執筆しました #ISUCON本 #isucon｜catatsuy｜note https://note.com/catatsuy/n/nae62e6b7f710
+
+その他の利用事例：
+
+  * インフラ研修 | Progate Path https://app.path.progate.com/tasks/8ybBQYEXl73ajnNRGc-E0/preview
+  * 日本CTO協会による合同ISUCON研修の紹介 - Pepabo Tech Portal https://tech.pepabo.com/2024/02/16/isucon-2023/
+  * private-isuのベンチマーカーをLambdaで実行する仕組みを公開しました | PR TIMES 開発者ブログ https://developers.prtimes.com/2024/01/29/private-isu-bench-lambda/
 
 #### ISUCON9 (2019)
 
@@ -217,25 +255,28 @@ https://github.com/isucon/isucon6-final
   * add unixtimestamp_key_names by catatsuy · Pull Request #47 · tagomoris/fluent-plugin-mysql https://github.com/tagomoris/fluent-plugin-mysql/pull/47
 
 
-### 趣味プロダクト
+### OSS開発・メンテナンス
 
+  * cubicdaiya/nginx-build: provides a command to build nginx seamlessly https://github.com/cubicdaiya/nginx-build
+    * nginx・OpenResty・freenginxなどをビルドするGo製CLIのメンテナンスを担当
   * catatsuy/purl: Streamlining Text Processing https://github.com/catatsuy/purl
     * sedやgrepの代替として使えるpurlを作りました https://zenn.dev/catatsuy/articles/71a51c47a3b7fa
   * catatsuy/bento: Bundled ENhancements for Tasks and Operations https://github.com/catatsuy/bento
     * ChatGPTのAPIを利用してGitのブランチ名・コミットメッセージを自動生成するbentoを作りました https://zenn.dev/catatsuy/articles/1b64fc13d2e0b9
   * catatsuy/kekkai: A lightweight Go tool for detecting file tampering by comparing content-based hashes stored securely in S3 https://github.com/catatsuy/kekkai
-    * ソースコード改竄検知ツールkekkaiの設計と導入・運用 | PR TIMES 開発者ブログ https://developers.prtimes.jp/2025/09/22/kekkai-design-and-deployment/
+    * ソースコード改竄検知ツールkekkaiの設計と導入・運用 | PR TIMES 開発者ブログ https://developers.prtimes.com/2025/09/22/kekkai-design-and-deployment/
     * レガシーPHP環境向けにGo製のファイル改竄検知CLIを開発し、ファイル内容のSHA256ハッシュを比較する仕組みをOSSとして公開
     * デプロイサーバーでマニフェストファイルを作成し、アプリケーションサーバーでマニフェストファイルの検証を行う仕組み
     * マニフェストファイルはS3に保存し、IAMで権限を管理
     * キャッシュや速度抑制などの仕組みがあり、実際の運用を実現
   * catatsuy/notify_slack: post to Slack on the command line https://github.com/catatsuy/notify_slack
+    * 2017年から開発・メンテナンスを継続しているGo製のCLI
     * notify_slackの使い方 https://zenn.dev/catatsuy/articles/81cd35d09402bc2edf5d
     * ISUCONの情報共有にはこれ！notify_slack！/isucon_notify_slack - Speaker Deck https://speakerdeck.com/catatsuy/isucon-notify-slack
     * 標準入力を適当にまとめてSlackに通知するnotify_slackを作りました – Tatsuya Kaneko – Medium https://catatsuy.medium.com/標準入力を適当にまとめてslackに通知するnotify-slackを作りました-e2e725a91c64
   * catatsuy/lls: you can get a list of files in a directory that contains a large number of files https://github.com/catatsuy/lls
     * ファイルが多すぎてlsが打てなくなったディレクトリでファイル名のリストを出すllsを作りました https://zenn.dev/catatsuy/articles/e5f3bc7944f9fe
-    * 旧ストレージ廃止大作戦−2900万超のファイルリストを取得する | PR TIMES 開発者ブログ https://developers.prtimes.jp/2021/09/15/decommissioning_old_storage_list_a_dir_29million/
+    * 旧ストレージ廃止大作戦−2900万超のファイルリストを取得する | PR TIMES 開発者ブログ https://developers.prtimes.com/2021/09/15/decommissioning_old_storage_list_a_dir_29million/
     * lls v0.0.2をリリースしました https://zenn.dev/catatsuy/articles/7e3292778396b4
   * catatsuy/cache: Cache Library for Go https://github.com/catatsuy/cache
     * GoのGenericsを利用したインメモリキャッシュのライブラリ
@@ -245,10 +286,14 @@ https://github.com/isucon/isucon6-final
 
 社内外の勉強会、カンファレンスで発表を行っている。
 
+* 帰ってきた『ISUCON2026』。運営×作問担当×参加者で語り合うAI時代の戦い方 - レバテックLAB https://levtech.jp/media/detail_956/
+  * ISUCON2026関連イベントのパネルディスカッションでモデレーターを担当
 * Goと一緒に育つCLI — 9年のOSS保守で見た標準ライブラリとtestingの進化 #gocon26 https://zenn.dev/catatsuy/articles/254b155f8d5992
   * Go Conference 2026での発表
+* Webアプリケーションにおけるキャッシュ戦略 https://zenn.dev/catatsuy/articles/8e2c1cf3d8083c
+  * 2026年3月の発表
 * 公式singleflightを約2倍高速化したGenerics対応実装と最適化 #gocon | Zenn https://zenn.dev/catatsuy/articles/901fbb10aa6ff2
-* 開発生産性可視化の意義とPR TIMESの事例 発表資料 | PR TIMES 開発者ブログ https://developers.prtimes.jp/2024/01/26/developer-productivity-engineering-materials/
+* 開発生産性可視化の意義とPR TIMESの事例 発表資料 | PR TIMES 開発者ブログ https://developers.prtimes.com/2024/01/26/developer-productivity-engineering-materials/
 * 次世代Webカンファレンス 2023のPerformanceセッションで登壇しました https://zenn.dev/catatsuy/articles/8fcf2e41d9f4d2
 * CDNを活用して高速なWebサービスを提供する https://zenn.dev/catatsuy/articles/ea86bdba548ab9
 * llsとcachectlから学ぶ、Goでシステムプログラミングをする方法 https://zenn.dev/catatsuy/articles/e15714f8e253d8
@@ -265,9 +310,9 @@ https://github.com/isucon/isucon6-final
 
 ## 技術系公開エントリ
 
+  * LLMを使って自分専用の推薦システムを作る https://zenn.dev/catatsuy/articles/ae2dcf867e7404
   * Go 1.27のhttptest.NewTestServerをAPIクライアントのテストで使ってみて分かったこと https://zenn.dev/catatsuy/articles/8e8dbf6afd1196
   * CDNを活用した画像配信の設計と最適化 https://zenn.dev/catatsuy/articles/43b5cf583fac76
-  * Webアプリケーションにおけるキャッシュ戦略 https://zenn.dev/catatsuy/articles/8e2c1cf3d8083c
   * DNSとSNIが見えにくくなる時代に、外部通信をどう見るか https://zenn.dev/catatsuy/articles/566f5e37076e53
   * 開発者が攻撃対象になった時代に、開発環境とCI/CDについて考えていること https://zenn.dev/catatsuy/articles/e2fc71d810613a
   * nginx-buildを使ってnginxでECHを有効化する方法 https://zenn.dev/catatsuy/articles/bd8d6432a3e975
@@ -275,13 +320,9 @@ https://github.com/isucon/isucon6-final
   * Goで安全に既存ファイルを更新したり再生成する方法 https://zenn.dev/catatsuy/articles/20833f8b9d5b34
   * MySQLが好きな私が、今はPostgreSQLを勧めたい理由 https://zenn.dev/catatsuy/articles/f3721135c6f8f6
   * memcachedは終わってない：単純なKVキャッシュとしての強さ https://zenn.dev/catatsuy/articles/50d77952394b9f
-  * ソースコード改竄検知ツールkekkaiの設計と導入・運用 | PR TIMES 開発者ブログ https://developers.prtimes.jp/2025/09/22/kekkai-design-and-deployment/
+  * ソースコード改竄検知ツールkekkaiの設計と導入・運用 | PR TIMES 開発者ブログ https://developers.prtimes.com/2025/09/22/kekkai-design-and-deployment/
   * ECH時代のインターネット検閲とその運用的課題 https://zenn.dev/catatsuy/articles/3b1e07e674c875
-  * ChatGPT APIを活用したGitHub Pull Request自動レビューの実践 | PR TIMES 開発者ブログ https://developers.prtimes.jp/2024/10/16/automating-github-pr-reviews-with-chatgpt-api/
-  * Webサービス上の画像変換とWebPの利用について | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/20201211-image-optim-webp/
-  * gaurunとGoのHTTP/2事情について | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/2019-12-13-110000/
-  * Goでproxy serverを作るときにハマるポイント | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/2018-12-05-105737/
-  * Google Cloud Functionsを使ってSlackで簡単にCDN上のキャッシュを消せるようにする話 | メルカリエンジニアリング https://engineering.mercari.com/blog/entry/2019-09-20-110000/
+  * ChatGPT APIを活用したGitHub Pull Request自動レビューの実践 | PR TIMES 開発者ブログ https://developers.prtimes.com/2024/10/16/automating-github-pr-reviews-with-chatgpt-api/
   * 政府によるインターネットの検閲とSNIについて - catatsuy - Medium https://catatsuy.medium.com/政府によるインターネットの検閲とsniについて-5339da2fad7c
   * これからドンドン使われていくSNIについて – catatsuy – Medium https://catatsuy.medium.com/これからドンドン使われていくsniについて-511e42254611
 
@@ -296,13 +337,21 @@ https://github.com/isucon/isucon6-final
 * 完全HTTPS化のメリットと極意を大規模Webサービス――ピクシブ、クックパッド、ヤフーの事例から探る：大規模HTTPS導入Night - ＠IT https://atmarkit.itmedia.co.jp/ait/articles/1707/13/news010.html
   * HTTPS化についてヤフー・クックパッド・ピクシブが語る！ - 大規模HTTPS導入Night - connpass https://pixiv.connpass.com/event/57970/
 
-## プログラミングスキル
+## 技術領域・専門性
+
+  * Webパフォーマンス：CDN、リバースプロキシ、キャッシュ、HTTP圧縮、画像配信
+  * ネットワーク・プロトコル：HTTP/1.1・HTTP/2・HTTP/3、TLS、DNS
+  * インフラ・SRE：Linux、オンプレミス、AWS、nginx、データベース、ログ基盤
+  * セキュリティ：認証認可、セキュリティ診断対応、ファイル改竄検知
+  * 技術マネジメント：技術選定、システム刷新、開発組織のマネジメント、開発生産性の改善
+
+### プログラミング言語
 
   * Go
     * ISUCONのベンチマーカー
     * ISUCON参照実装作成
     * 広告配信サーバー開発
-    * 他多数
+    * OSSの開発・メンテナンス（nginx-build、notify_slack、kekkai、lls、cacheなど）
   * PHP
     * pixivの開発で主に利用
     * PHP7.1化も担当
